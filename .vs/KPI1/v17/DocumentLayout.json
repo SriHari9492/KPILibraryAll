@@ -1,0 +1,335 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\KPI1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|c:\\users\\user\\source\\repos\\kpi1\\kpi1\\controls\\multiselectfilter.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|solutionrelative:kpi1\\controls\\multiselectfilter.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|C:\\Users\\user\\source\\repos\\KPI1\\kpi1\\controls\\multiselectfilter.ascx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|solutionrelative:kpi1\\controls\\multiselectfilter.ascx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|C:\\Users\\user\\source\\repos\\KPI1\\kpi1\\controls\\filterboxcontrol.ascx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|solutionrelative:kpi1\\controls\\filterboxcontrol.ascx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|C:\\Users\\user\\source\\repos\\KPI1\\kpi1\\controls\\filterboxcontrol.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|solutionrelative:kpi1\\controls\\filterboxcontrol.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|C:\\Users\\user\\source\\repos\\KPI1\\kpi1\\freport.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|solutionrelative:kpi1\\freport.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|C:\\Users\\user\\source\\repos\\KPI1\\kpi1\\freport.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|solutionrelative:kpi1\\freport.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|C:\\Users\\user\\source\\repos\\KPI1\\kpi1\\stake1.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|solutionrelative:kpi1\\stake1.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|C:\\Users\\user\\source\\repos\\KPI1\\kpi1\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|solutionrelative:kpi1\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|C:\\Users\\user\\source\\repos\\KPI1\\kpi1\\stake1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|solutionrelative:kpi1\\stake1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|C:\\Users\\user\\source\\repos\\KPI1\\kpi1\\report.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|solutionrelative:kpi1\\report.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|C:\\Users\\user\\source\\repos\\KPI1\\kpi1\\report.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|solutionrelative:kpi1\\report.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|C:\\Users\\user\\source\\repos\\KPI1\\kpi1\\adminreport.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|solutionrelative:kpi1\\adminreport.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|C:\\Users\\user\\source\\repos\\KPI1\\kpi1\\adminreport.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|solutionrelative:kpi1\\adminreport.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|C:\\Users\\user\\source\\repos\\KPI1\\kpi1\\stakeholderreport.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|solutionrelative:kpi1\\stakeholderreport.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|C:\\Users\\user\\source\\repos\\KPI1\\kpi1\\stakeholderreport.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|solutionrelative:kpi1\\stakeholderreport.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|C:\\Users\\user\\source\\repos\\KPI1\\kpi1\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|solutionrelative:kpi1\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|C:\\Users\\user\\source\\repos\\KPI1\\kpi1\\getquarterdates.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|solutionrelative:kpi1\\getquarterdates.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|C:\\Users\\user\\source\\repos\\KPI1\\kpi1\\getquarterdates.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|solutionrelative:kpi1\\getquarterdates.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|C:\\Users\\user\\source\\repos\\KPI1\\kpi1\\default.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{CD8E53D2-B177-494B-AE08-1CEEF98E43D7}|KPI1\\KPI1.vbproj|solutionrelative:kpi1\\default.aspx.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FReport.aspx.vb",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\FReport.aspx.vb",
+              "RelativeDocumentMoniker": "KPI1\\FReport.aspx.vb",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\FReport.aspx.vb",
+              "RelativeToolTip": "KPI1\\FReport.aspx.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-30T09:20:12.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FilterBoxControl.ascx",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Controls\\FilterBoxControl.ascx",
+              "RelativeDocumentMoniker": "KPI1\\Controls\\FilterBoxControl.ascx",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Controls\\FilterBoxControl.ascx",
+              "RelativeToolTip": "KPI1\\Controls\\FilterBoxControl.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2025-12-30T09:23:55.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FilterBoxControl.ascx.vb",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Controls\\FilterBoxControl.ascx.vb",
+              "RelativeDocumentMoniker": "KPI1\\Controls\\FilterBoxControl.ascx.vb",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Controls\\FilterBoxControl.ascx.vb",
+              "RelativeToolTip": "KPI1\\Controls\\FilterBoxControl.ascx.vb",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAiwK0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-30T09:24:33.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MultiSelectFilter.ascx",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Controls\\MultiSelectFilter.ascx",
+              "RelativeDocumentMoniker": "KPI1\\Controls\\MultiSelectFilter.ascx",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Controls\\MultiSelectFilter.ascx",
+              "RelativeToolTip": "KPI1\\Controls\\MultiSelectFilter.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2025-12-30T09:25:52.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FReport.aspx",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\FReport.aspx",
+              "RelativeDocumentMoniker": "KPI1\\FReport.aspx",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\FReport.aspx",
+              "RelativeToolTip": "KPI1\\FReport.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-30T09:19:24.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MultiSelectFilter.ascx.vb",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Controls\\MultiSelectFilter.ascx.vb",
+              "RelativeDocumentMoniker": "KPI1\\Controls\\MultiSelectFilter.ascx.vb",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Controls\\MultiSelectFilter.ascx.vb",
+              "RelativeToolTip": "KPI1\\Controls\\MultiSelectFilter.ascx.vb",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-30T09:26:14.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Stake1.aspx.vb",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Stake1.aspx.vb",
+              "RelativeDocumentMoniker": "KPI1\\Stake1.aspx.vb",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Stake1.aspx.vb",
+              "RelativeToolTip": "KPI1\\Stake1.aspx.vb",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAvwG8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-30T11:23:35.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Report.aspx",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Report.aspx",
+              "RelativeDocumentMoniker": "KPI1\\Report.aspx",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Report.aspx",
+              "RelativeToolTip": "KPI1\\Report.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-30T11:19:21.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Default.aspx",
+              "RelativeDocumentMoniker": "KPI1\\Default.aspx",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Default.aspx",
+              "RelativeToolTip": "KPI1\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-30T09:11:52.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminReport.aspx",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\AdminReport.aspx",
+              "RelativeDocumentMoniker": "KPI1\\AdminReport.aspx",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\AdminReport.aspx",
+              "RelativeToolTip": "KPI1\\AdminReport.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-30T11:16:35.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "StakeholderReport.aspx.vb",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\StakeholderReport.aspx.vb",
+              "RelativeDocumentMoniker": "KPI1\\StakeholderReport.aspx.vb",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\StakeholderReport.aspx.vb",
+              "RelativeToolTip": "KPI1\\StakeholderReport.aspx.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-30T11:11:22.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StakeholderReport.aspx",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\StakeholderReport.aspx",
+              "RelativeDocumentMoniker": "KPI1\\StakeholderReport.aspx",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\StakeholderReport.aspx",
+              "RelativeToolTip": "KPI1\\StakeholderReport.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-30T11:10:30.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminReport.aspx.vb",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\AdminReport.aspx.vb",
+              "RelativeDocumentMoniker": "KPI1\\AdminReport.aspx.vb",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\AdminReport.aspx.vb",
+              "RelativeToolTip": "KPI1\\AdminReport.aspx.vb",
+              "ViewState": "AgIAAPUAAAAAAAAAAAAUwDQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-30T11:17:08.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Report.aspx.vb",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Report.aspx.vb",
+              "RelativeDocumentMoniker": "KPI1\\Report.aspx.vb",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Report.aspx.vb",
+              "RelativeToolTip": "KPI1\\Report.aspx.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-30T11:20:05.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Stake1.aspx",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Stake1.aspx",
+              "RelativeDocumentMoniker": "KPI1\\Stake1.aspx",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Stake1.aspx",
+              "RelativeToolTip": "KPI1\\Stake1.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-30T11:22:35.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GetQuarterDates.aspx.vb",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\GetQuarterDates.aspx.vb",
+              "RelativeDocumentMoniker": "KPI1\\GetQuarterDates.aspx.vb",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\GetQuarterDates.aspx.vb",
+              "RelativeToolTip": "KPI1\\GetQuarterDates.aspx.vb",
+              "ViewState": "AgIAABEAAAAAAAAAAAAUwDIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-30T09:21:21.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GetQuarterDates.aspx",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\GetQuarterDates.aspx",
+              "RelativeDocumentMoniker": "KPI1\\GetQuarterDates.aspx",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\GetQuarterDates.aspx",
+              "RelativeToolTip": "KPI1\\GetQuarterDates.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-30T09:21:11.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Web.config",
+              "RelativeDocumentMoniker": "KPI1\\Web.config",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Web.config",
+              "RelativeToolTip": "KPI1\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-30T09:17:39.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Default.aspx.vb",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Default.aspx.vb",
+              "RelativeDocumentMoniker": "KPI1\\Default.aspx.vb",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\KPI1\\KPI1\\Default.aspx.vb",
+              "RelativeToolTip": "KPI1\\Default.aspx.vb",
+              "ViewState": "AgIAAK0CAAAAAAAAAAAuwAEDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-30T09:15:20.446Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
