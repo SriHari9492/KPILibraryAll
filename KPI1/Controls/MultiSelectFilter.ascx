@@ -17,7 +17,6 @@
 
 
 
-<%--   This is Sri hari--%>
 
    <%-- <div class="ms-wrapper">--%>
 

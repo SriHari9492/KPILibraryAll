@@ -51,6 +51,15 @@
         CheckBoxList.DataBind()
 
         txtSelected.Text = ""
+
+
+        If IsPeriodFilter Then
+            For i As Integer = 0 To CheckBoxList.Items.Count - 1
+                Dim item = CheckBoxList.Items(i)
+                item.Attributes("onclick") =
+                $"handleSingleSelect('{CheckBoxList.ClientID}', {i}); return false;"
+            Next
+        End If
     End Sub
 
 

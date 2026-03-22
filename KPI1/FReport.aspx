@@ -34,41 +34,73 @@
 
 
             // UPDATE TEXTBOX
-            function updateText(cbList) {
-                let wrapper = cbList.closest(".listViewBox");
-                let txt = wrapper.previousElementSibling.querySelector("input[type='text']");
-                let labels = cbList.querySelectorAll("label");
-                let boxes = cbList.querySelectorAll("input[type='checkbox']");
+            //function updateText(cbList) {
+            //    let wrapper = cbList.closest(".listViewBox");
+            //    let txt = wrapper.previousElementSibling.querySelector("input[type='text']");
+            //    let labels = cbList.querySelectorAll("label");
+            //    let boxes = cbList.querySelectorAll("input[type='checkbox']");
 
-                let selected = [];
+            //    let selected = [];
 
-                boxes.forEach((b, i) => {
-                    if (b.checked)
-                        selected.push(labels[i].innerText.trim());
-                });)
+            //    boxes.forEach((b, i) => {
+            //        if (b.checked)
+            //            selected.push(labels[i].innerText.trim());
+            //    });)
 
-                txt.value = selected.join(",");
-            }
+            //    txt.value = selected.join(",");
+            //}
 
-            // AUTO UPDATE REPORTFROM / REPORTTO
-            function updateReportDates(cbList) {38
+            //// AUTO UPDATE REPORTFROM / REPORTTO
+            //function updateReportDates(cbList) {38
 
-                let wrapper = cbList.closest(".listViewBox");
-                let period = wrapper.previousElementSibling.querySelector("input[type='text']").value;
+            //    let wrapper = cbList.closest(".listViewBox");
+            //    let period = wrapper.previousElementSibling.querySelector("input[type='text']").value;
 
-                if (!period) return;
+            //    if (!period) return;
 
-                fetch("GetQuarterDates.aspx?period=" + period)
-                    .then(r => r.json())
-                    .then(d => {
+            //    fetch("GetQuarterDates.aspx?period=" + period)
+            //        .then(r => r.json())
+            //        .then(d => {
 
-                        document.getElementById("ctl00_MainContent_FilterBoxControl_fltReportFrom_ListView_TextBox").value = d.from;
-                        document.getElementById("ctl00_MainContent_FilterBoxControl_fltReportTo_ListView_TextBox").value = d.to;
+            //            //document.getElementById("ctl00_MainContent_FilterBoxControl_fltReportFrom_ListView_TextBox").value = d.from;
+            //            //document.getElementById("ctl00_MainContent_FilterBoxControl_fltReportTo_ListView_TextBox").value = d.to;
 
-                    });
-            }
+            //            const fromBox = document.getElementById("ctl00_MainContent_FilterBoxControl_fltReportFrom_ListView_TextBox");
+            //            const toBox = document.getElementById("ctl00_MainContent_FilterBoxControl_fltReportTo_ListView_TextBox");
+            //            if (fromBox) fromBox.value = d.from;
+            //            if (toBox) toBox.value = d.to;
 
-        });
+
+            //        });
+            //}
+
+
+
+
+
+
+
+                const fromBox = document.getElementById("ctl00_MainContent_FilterBoxControl_fltReportFrom_ListView_TextBox");
+                const toBox = document.getElementById("ctl00_MainContent_FilterBoxControl_fltReportTo_ListView_TextBox")
+                document.addEventListener("DOMContentLoaded", function () {
+                    // ... rest of your code ...
+
+                    function updateReportDates(cbList) {
+                        let wrapper = cbList.closest(".ms-wrapper");
+                        let period = wrapper.querySelector("input.ms-text").value;
+
+                        if (!period) return;
+
+                        fetch("GetQuarterDates.aspx?period=" + encodeURIComponent(period))
+                            .then(r => r.json())
+                            .then(d => {
+                                document.getElementById(reportFromBoxId).value = d.from;
+                                document.getElementById(reportToBoxId).value = d.to;
+                            });
+                    }
+                });
+  
+      
 
   </script>
 
@@ -324,6 +356,10 @@
         <asp:Panel ID="pnlReport" runat="server">
             <asp:Literal ID="litMessage" runat="server"></asp:Literal>
         </asp:Panel>
+
+
+
+
 
     </form>
 </body>  
